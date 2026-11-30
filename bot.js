@@ -13,9 +13,9 @@ const bot = new TelegramBot(TOKEN, { polling: true });
 
 // ─── Majburiy obuna kanali ─────────────────────────────────────────────────────
 
-const KANAL_ID       = -1002323019888;
-const KANAL_USERNAME = '@Jabborovman';
-const KANAL_URL      = 'https://t.me/Jabborovman'
+const KANAL_ID       = -1004474421120;
+const KANAL_USERNAME = '@JabborovmanChat';
+const KANAL_URL      = 'https://t.me/JabborovmanChat'
 /**
  * Foydalanuvchi kanalga obuna bo'lganini tekshiradi.
  * true  → obuna bo'lgan
